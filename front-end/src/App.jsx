@@ -6,7 +6,7 @@ export default function App() {
 
   useEffect(() => {
 
-    fetch("http://localhost:3000/projects")
+    fetch("/api/projects")
 
       .then((response) => response.json())
 

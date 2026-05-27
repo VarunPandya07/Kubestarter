@@ -20,6 +20,6 @@ spec:
     spec:
       containers:
       - name: frontend
-        image: mrpandya3117/portfolio-frontend:v1
+        image: mrpandya3117/portfolio-frontend:v3
         ports:
         - containerPort: 80
